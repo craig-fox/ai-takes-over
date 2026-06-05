@@ -1,0 +1,15 @@
+services:
+  backend:
+    build: ./getting-killed
+    ports:
+      - "8080:8080"
+    environment:
+      LLM_API_KEY: ${LLM_API_KEY:-}
+      LLM_MODEL: ${LLM_MODEL:-openai/gpt-4o-mini}
+
+  frontend:
+    build: ./getting-killed-ui
+    ports:
+      - "80:80"
+    depends_on:
+      - backend

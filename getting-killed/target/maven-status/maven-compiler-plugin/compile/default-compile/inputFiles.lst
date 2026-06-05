@@ -1,0 +1,11 @@
+/Users/craigfox/Projects/ai-takes-over/getting-killed/src/main/java/cameron_winter/getting_killed/GettingKilledApplication.java
+/Users/craigfox/Projects/ai-takes-over/getting-killed/src/main/java/cameron_winter/getting_killed/config/AppConfig.java
+/Users/craigfox/Projects/ai-takes-over/getting-killed/src/main/java/cameron_winter/getting_killed/controller/QueryController.java
+/Users/craigfox/Projects/ai-takes-over/getting-killed/src/main/java/cameron_winter/getting_killed/dto/QueryIntent.java
+/Users/craigfox/Projects/ai-takes-over/getting-killed/src/main/java/cameron_winter/getting_killed/dto/QueryRequest.java
+/Users/craigfox/Projects/ai-takes-over/getting-killed/src/main/java/cameron_winter/getting_killed/dto/QueryResponse.java
+/Users/craigfox/Projects/ai-takes-over/getting-killed/src/main/java/cameron_winter/getting_killed/entity/Sale.java
+/Users/craigfox/Projects/ai-takes-over/getting-killed/src/main/java/cameron_winter/getting_killed/repository/SaleRepository.java
+/Users/craigfox/Projects/ai-takes-over/getting-killed/src/main/java/cameron_winter/getting_killed/service/IntentParserService.java
+/Users/craigfox/Projects/ai-takes-over/getting-killed/src/main/java/cameron_winter/getting_killed/service/QueryExecutorService.java
+/Users/craigfox/Projects/ai-takes-over/getting-killed/src/main/java/cameron_winter/getting_killed/service/QueryService.java

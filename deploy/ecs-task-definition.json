@@ -1,0 +1,29 @@
+{
+  "family": "getting-killed",
+  "networkMode": "awsvpc",
+  "requiresCompatibilities": ["FARGATE"],
+  "cpu": "512",
+  "memory": "1024",
+  "containerDefinitions": [
+    {
+      "name": "backend",
+      "image": "<account-id>.dkr.ecr.<region>.amazonaws.com/getting-killed:latest",
+      "essential": true,
+      "portMappings": [{ "containerPort": 8080, "protocol": "tcp" }],
+      "environment": [
+        { "name": "LLM_MODEL", "value": "openai/gpt-4o-mini" }
+      ],
+      "secrets": [
+        { "name": "LLM_API_KEY", "valueFrom": "arn:aws:secretsmanager:<region>:<account-id>:secret:llm-api-key" }
+      ],
+      "logConfiguration": {
+        "logDriver": "awslogs",
+        "options": {
+          "awslogs-group": "/ecs/getting-killed",
+          "awslogs-region": "<region>",
+          "awslogs-stream-prefix": "backend"
+        }
+      }
+    }
+  ]
+}

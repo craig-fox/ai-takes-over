@@ -1,0 +1,12 @@
+INSERT INTO sales (category, region, amount, sale_date) VALUES ('Electronics', 'North', 1200.00, '2025-01-15');
+INSERT INTO sales (category, region, amount, sale_date) VALUES ('Electronics', 'South', 850.50, '2025-01-18');
+INSERT INTO sales (category, region, amount, sale_date) VALUES ('Clothing', 'East', 320.00, '2025-01-20');
+INSERT INTO sales (category, region, amount, sale_date) VALUES ('Clothing', 'West', 410.75, '2025-02-01');
+INSERT INTO sales (category, region, amount, sale_date) VALUES ('Food', 'North', 95.25, '2025-02-05');
+INSERT INTO sales (category, region, amount, sale_date) VALUES ('Food', 'South', 110.00, '2025-02-08');
+INSERT INTO sales (category, region, amount, sale_date) VALUES ('Electronics', 'East', 2200.00, '2025-02-12');
+INSERT INTO sales (category, region, amount, sale_date) VALUES ('Clothing', 'North', 275.50, '2025-02-14');
+INSERT INTO sales (category, region, amount, sale_date) VALUES ('Food', 'West', 88.00, '2025-02-18');
+INSERT INTO sales (category, region, amount, sale_date) VALUES ('Electronics', 'West', 975.00, '2025-03-01');
+INSERT INTO sales (category, region, amount, sale_date) VALUES ('Clothing', 'South', 540.00, '2025-03-05');
+INSERT INTO sales (category, region, amount, sale_date) VALUES ('Food', 'East', 132.40, '2025-03-10');
